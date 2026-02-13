@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Car Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Game Container -->
+    <div class="game-container">
+        <!-- Score Display -->
+        <div class="score-display">
+            <h2>Score: <span id="score">0</span></h2>
+        </div>
+
+        <!-- Road/Game Area -->
+        <div id="road" class="road">
+            <!-- Road Lines (for visual effect) -->
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+
+            <!-- Player Car -->
+            <div id="player-car" class="car player-car"></div>
+
+            <!-- Enemy Cars will be added dynamically by JavaScript -->
+        </div>
+
+        <!-- Game Over Screen (hidden by default) -->
+        <div id="game-over" class="game-over hidden">
+            <h1>Game Over!</h1>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <button id="restart-btn">Restart Game</button>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <p>Use ← → Arrow Keys to Move</p>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
